@@ -2,7 +2,7 @@
 title: Getting Started
 ---
 
-*OpenWeatherMap PHP API* is a PHP client for weather APIs from [OpenWeatherMap.org](http://www.OpenWeatherMap.org).
+*API* is a PHP client for weather APIs from [OpenWeatherMap.org](http://www.OpenWeatherMap.org).
 
 This project aims to normalise the provided data and remove inconsistencies.
 It is **not** maintained by OpenWeatherMap and **not** an official API wrapper.

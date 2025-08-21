@@ -15,7 +15,7 @@ module.exports = {
   projectName: project, // Usually your repo name.
   themeConfig: {
     prism: {
-      additionalLanguages: ["php"]
+      additionalLanguages: ["php", "json", "bash", "yaml"],
     },
     navbar: {
       title: title,

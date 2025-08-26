@@ -1,5 +1,5 @@
-const user = "cmfcmf";
-const project = "OpenWeatherMap-PHP-API";
+const user = "henry";
+const project = "docs";
 const githubUserUrl = `https://github.com/${user}`;
 const githubUrl = `${githubUserUrl}/${project}`;
 
